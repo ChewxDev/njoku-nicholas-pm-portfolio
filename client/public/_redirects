@@ -1,0 +1,7 @@
+/api/projects /.netlify/functions/projects 200
+/api/resources /.netlify/functions/resources 200  
+/api/contact /.netlify/functions/contact 200
+/api/contact-submissions /.netlify/functions/contact-submissions 200
+
+# Fallback for all other routes to index.html (SPA routing)
+/* /index.html 200
